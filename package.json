@@ -1,7 +1,7 @@
 {
-  "name": "nashik-kumbh-pilgrim-app",
-  "version": "4.3.0",
-  "description": "Nashik Kumbh Sahayak 2027 V4.3 Secure Pilgrim App",
+  "name": "nashik-mahakumbh-sarthi",
+  "version": "4.4.0",
+  "description": "Nashik Mahakumbh Sarthi — V4.4 Secure Pilgrim App",
   "scripts": {
     "sync:android": "npx cap sync android"
   },
